@@ -1,0 +1,98 @@
+body {
+
+    font-family: Arial;
+
+    background: linear-gradient(135deg,
+            #87CEEB,
+            #4FC3F7,
+            #00BFFF);
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    color: white;
+}
+
+.container {
+
+    width: 80%;
+
+    margin: auto;
+
+    padding-top: 50px;
+}
+
+h1 {
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+    font-size: 45px;
+}
+
+.task-input {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 30px;
+}
+
+input {
+
+    flex: 1;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+}
+
+button {
+
+    padding: 15px 25px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: white;
+
+    color: #0077b6;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.task-card {
+
+    background: rgba(255, 255, 255, 0.2);
+
+    padding: 20px;
+
+    margin-top: 15px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    backdrop-filter: blur(10px);
+}
+
+.completed {
+
+    text-decoration: line-through;
+
+    opacity: 0.7;
+}
